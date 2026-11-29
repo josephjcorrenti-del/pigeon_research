@@ -1,116 +1,98 @@
-# Data Engineering Core - TODO
+# Pigeon Research - TODO
 
 ## Phase 0 - Project Establishment
 
 - [x] Define repository name.
 - [x] Define repository responsibilities.
-- [x] Establish professional development objectives.
-- [x] Establish certification objectives.
-- [x] Inspect local development environment.
-- [x] Verify base development environment.
+- [x] Define initial research objectives.
+- [x] Define initial research source.
 - [x] Create local repository structure.
 - [x] Establish architectural decisions.
 - [x] Establish development roadmap.
 - [x] Establish architecture documentation.
-- [x] Establish certification tracking.
 - [x] Establish README.
 - [x] Establish Git ignore rules.
 - [x] Establish Python virtual environment.
 - [x] Establish Python packaging.
 - [x] Establish automated testing framework.
-- [ ] Verify GitHub authentication.
 - [ ] Create remote Git repository.
 - [ ] Establish continuous integration.
 - [x] Establish Databricks environment.
-- [ ] Verify local-to-Databricks development workflow.
+- [ ] Establish core package dependency.
 
-## Phase 1 - Minimum Viable Core
+## Phase 1 - Initial End-to-End Pipeline
 
-### Configuration and Environment
+### Environment and Configuration
 
-- [ ] Establish environment configuration.
-- [ ] Define initial JSON pipeline configuration schema.
-- [ ] Implement configuration loading.
-- [ ] Implement configuration validation.
-- [ ] Resolve repository-relative SQL file locations.
+- [ ] Establish project environment configuration.
+- [ ] Establish project catalog.
+- [ ] Establish Bronze, Silver and Gold schemas.
+- [ ] Establish SQL file organization.
+- [ ] Establish JSON pipeline configuration organization.
 
-### Application Logging
+### Source Acquisition
 
-- [ ] Establish application logging.
-  - [ ] Define logging configuration.
-  - [ ] Support human-readable log formatting.
-  - [ ] Support structured JSON log formatting.
-  - [ ] Establish execution correlation identifiers.
-  - [ ] Verify logging configuration through automated tests.
+- [ ] Identify authoritative Darwin source material.
+- [ ] Select initial publication edition.
+- [ ] Identify initial research dataset.
+- [ ] Define source provenance requirements.
 
-### Data Access
+### Bronze
 
-- [ ] Define initial data access interfaces.
-- [ ] Implement basic read functionality.
-  - [ ] Support reading files using Spark SQL.
-  - [ ] Support reading catalog tables using Spark SQL.
-  - [ ] Support named temporary input datasets.
-  - [ ] Support multiple input datasets.
-  - [ ] Verify read functionality through automated tests.
+- [ ] Establish raw source storage.
+- [ ] Acquire initial source data.
+- [ ] Preserve original source data.
+- [ ] Record source metadata.
+- [ ] Define Bronze pipeline configuration.
+- [ ] Establish Bronze SQL processing.
+- [ ] Persist initial Bronze dataset.
+- [ ] Verify repeatable ingestion.
 
-### Data Manipulation
+### Silver
 
-- [ ] Define initial manipulation interface.
-- [ ] Implement basic SQL manipulation functionality.
-  - [ ] Load standalone SQL files.
-  - [ ] Execute SQL transformations.
-  - [ ] Expose named intermediate datasets.
-  - [ ] Support ordered manipulation steps.
-  - [ ] Avoid unnecessary intermediate persistence.
-  - [ ] Verify manipulation functionality through automated tests.
+- [ ] Define initial research data model.
+- [ ] Define Silver pipeline configuration.
+- [ ] Establish Silver SQL transformations.
+- [ ] Standardize initial research observations.
+- [ ] Preserve original measurements and terminology.
+- [ ] Validate standardized observations.
+- [ ] Persist initial Silver dataset.
 
-### Data Persistence
+### Gold
 
-- [ ] Define initial write interface.
-- [ ] Implement basic write functionality.
-  - [ ] Support writing named datasets to files.
-  - [ ] Support writing named datasets to managed Delta tables.
-  - [ ] Support multiple output datasets.
-  - [ ] Separate persistence from manipulation logic.
-  - [ ] Verify write functionality through automated tests.
+- [ ] Define initial research question.
+- [ ] Define Gold pipeline configuration.
+- [ ] Establish Gold SQL transformations.
+- [ ] Create initial analytical dataset.
+- [ ] Persist initial Gold dataset.
+- [ ] Validate analytical results.
 
-### Pipeline Execution
+### Integration
 
-- [ ] Define initial pipeline execution interface.
-- [ ] Coordinate reading, manipulation and writing.
-- [ ] Establish execution logging.
-- [ ] Establish error handling.
-- [ ] Establish temporary dataset lifecycle.
+- [ ] Configure application logging.
+- [ ] Verify pipeline execution correlation.
+- [ ] Verify reusable core functionality.
 - [ ] Verify JSON-driven pipeline execution.
-- [ ] Verify pipeline execution through automated tests.
-
-### Integration and Distribution
-
-- [ ] Verify execution in Databricks.
-- [ ] Verify multiple-input pipeline execution.
-- [ ] Verify sequential SQL manipulation.
-- [ ] Verify independent output persistence.
-- [ ] Verify multiple-output pipeline execution.
-- [ ] Package core for consumption by a domain project.
-- [ ] Verify consumption by pigeon_research.
+- [ ] Verify independent data persistence.
+- [ ] Verify source-to-Gold traceability.
+- [ ] Verify pipeline reproducibility.
+- [ ] Document initial research results.
 
 ## Backlog
 
-- [ ] Data modification operations.
-- [ ] Incremental ingestion.
-- [ ] Delta merge operations.
-- [ ] Schema validation.
-- [ ] Schema evolution.
-- [ ] Ingestion metadata.
-- [ ] Additional input and output types.
-- [ ] Pipeline auditing.
-  - [ ] Define operational audit schemas.
-  - [ ] Implement configurable audit persistence.
-  - [ ] Establish operation metrics.
-  - [ ] Verify audit failure behavior.
-- [ ] Platform monitoring integration.
-- [ ] Deployment automation.
-- [ ] Performance optimization.
+- [ ] Establish operational audit storage.
+- [ ] Verify persistent pipeline auditing.
+- [ ] Additional Darwin research material.
+- [ ] Historical breed classification.
+- [ ] Modern scientific research datasets.
+- [ ] Modern genomic data.
+- [ ] Breed ancestry analysis.
+- [ ] Trait inheritance analysis.
+- [ ] Pedigree data model.
+- [ ] Breeding prediction engine.
+- [ ] Genetic diversity analysis.
+- [ ] Multigenerational breeding simulation.
+- [ ] Research dashboards.
 - [ ] Evaluate R for statistical and genetic analysis.
 - [ ] Evaluate SparkR and sparklyr for distributed analytical processing.
 - [ ] Evaluate R integration with Gold datasets.
