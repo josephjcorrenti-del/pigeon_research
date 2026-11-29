@@ -17,7 +17,7 @@
 - [x] Establish Git ignore rules.
 - [x] Establish Python virtual environment.
 - [x] Establish Python packaging.
-- [ ] Establish automated testing framework.
+- [x] Establish automated testing framework.
 - [ ] Verify GitHub authentication.
 - [ ] Create remote Git repository.
 - [ ] Establish continuous integration.
@@ -111,3 +111,6 @@
 - [ ] Platform monitoring integration.
 - [ ] Deployment automation.
 - [ ] Performance optimization.
+- [ ] Evaluate R for statistical and genetic analysis.
+- [ ] Evaluate SparkR and sparklyr for distributed analytical processing.
+- [ ] Evaluate R integration with Gold datasets.
