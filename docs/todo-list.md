@@ -16,7 +16,7 @@
 - [x] Establish Python packaging.
 - [x] Establish automated testing framework.
 - [x] Create remote Git repository.
-- [ ] Establish continuous integration.
+- [x] Establish continuous integration.
 - [x] Establish Databricks environment.
 - [ ] Establish core package dependency.
 
