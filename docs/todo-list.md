@@ -15,10 +15,10 @@
 - [x] Establish Python virtual environment.
 - [x] Establish Python packaging.
 - [x] Establish automated testing framework.
-- [ ] Create remote Git repository.
-- [ ] Establish continuous integration.
+- [x] Create remote Git repository.
+- [x] Establish continuous integration.
 - [x] Establish Databricks environment.
-- [ ] Establish core package dependency.
+- [x] Establish core package dependency.
 
 ## Phase 1 - Initial End-to-End Pipeline
 
