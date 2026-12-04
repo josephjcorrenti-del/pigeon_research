@@ -105,3 +105,45 @@ implementation.
 
 A TODO item shall not be marked complete until its
 acceptance requirements have been satisfied.
+
+## 010 - Automated Testing Standards
+
+The project shall follow automated testing standards consistent with data_engineering_core.
+
+Tests shall favor explicit behavior verification, readability, maintainability and reproducibility.
+
+Related tests shall be logically grouped.
+
+Duplicated test setup shall be reduced through reusable fixtures or helper functions where appropriate.
+
+Distinct research, transformation and data quality scenarios shall retain independent test coverage.
+
+Unit testing and Databricks integration testing shall be treated as distinct responsibilities.
+
+Research data validation shall include verification of source preservation, provenance and transformation correctness where applicable.
+
+Existing automated tests shall pass before implementation changes are considered complete.
+
+## 011 - Environment Separation
+
+Development and production research data shall be logically separated.
+
+The initial development environment shall use the sandbox catalog.
+
+The initial production environment shall use the pigeon_research catalog.
+
+The initial environment names shall be dev and prod.
+
+Both environments shall use consistent logical Bronze, Silver and Gold schema names.
+
+Environment-specific configuration values shall be maintained within the consuming project.
+
+Environment selection shall be explicit.
+
+Python implementation and transformation SQL shall not require modification solely to switch execution environments.
+
+Development and integration testing shall target the development environment unless another environment is explicitly required.
+
+Production research data shall not be used as the default target for development or experimental processing.
+
+Environment selection and configuration resolution shall utilize reusable functionality provided by data_engineering_core.
